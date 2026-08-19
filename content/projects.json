@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Field Projects | TICOSO Malawi",
+    "description": "Track TICOSO's ongoing and completed field projects across Nsanje District."
+  },
+  "header": {
+    "title": "Active & Completed Field Projects",
+    "subtitle": "Monitored, transparent project executions bringing solar power, clean water, and agricultural equipment to villages in Nsanje."
+  },
+  "projects": [
+    {
+      "id": "proj-solar-irr",
+      "title": "Shire Valley Solar Drip Irrigation Scheme",
+      "programmeId": "prog-agri",
+      "description": "Constructing solar-powered irrigation schemes to enable dry-season farming for over 350 rural households.",
+      "longDescription": "This project installs photovoltaic water pump systems along floodplains, diverting sustainable water sources to dry-season crops. Farmers who previously relied on unreliable rain can now harvest three times a year, ensuring food security and earning cash income through surplus vegetable sales.",
+      "location": "Makhanga Area, Nsanje",
+      "status": "ongoing",
+      "beneficiaryTarget": 1750,
+      "budgetUSD": 45000,
+      "startDate": "2025-02-15",
+      "endDate": "2026-08-30",
+      "imageUrl": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=800",
+      "featured": true
+    },
+    {
+      "id": "proj-wash-school",
+      "title": "Safe WASH facilities in Primary Schools",
+      "programmeId": "prog-edu",
+      "description": "Building modern toilet structures, drilling clean water boreholes, and distributing sanitary wear to ensure girls stay in school.",
+      "longDescription": "By constructing modern, VIP-latrines with private changing rooms and installing water handpumps inside schools, we are improving hygienic safety and removing major educational barriers for adolescent girls.",
+      "location": "Tengani and Chimombo Schools",
+      "status": "completed",
+      "beneficiaryTarget": 3400,
+      "budgetUSD": 28000,
+      "startDate": "2024-06-01",
+      "endDate": "2025-05-15",
+      "imageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+      "featured": true
+    },
+    {
+      "id": "proj-maternal-mobile",
+      "title": "Ndamera Mobile Maternal & Infant Health Outposts",
+      "programmeId": "prog-health",
+      "description": "Deploying motorcycle-ambulance referrals and monthly nutritional screening clinics in hard-to-reach rural zones.",
+      "longDescription": "Ndamera border communities face long distances to health centers. Our mobile outposts ensure expectant mothers receive prenatal checkups, tetanus vaccinations, and emergency transport assistance.",
+      "location": "Ndamera and Nyachilenda, Nsanje",
+      "status": "ongoing",
+      "beneficiaryTarget": 4200,
+      "budgetUSD": 32000,
+      "startDate": "2025-01-10",
+      "endDate": "2026-12-31",
+      "imageUrl": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&q=80&w=800",
+      "featured": true
+    }
+  ]
+}

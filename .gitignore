@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+publish-history.json
+media-assets.json
+users.json
+activity-logs.json
+seo-config.json
+backups/

@@ -1,0 +1,8 @@
+{
+  "name": "Tiphedzane Community Support Organisation",
+  "description": "Official corporate website for Tiphedzane Community Support Organisation (TICOSO), an NGO based in Nsanje, Malawi, working to improve lives through community development, climate resilience, education, and health.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

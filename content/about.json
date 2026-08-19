@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "About TICOSO | Tiphedzane Community Support Organisation",
+    "description": "Learn about TICOSO's history, leadership, vision, mission, and governance in Nsanje District, Malawi."
+  },
+  "header": {
+    "title": "Rooted in Nsanje District, Driving Grassroots Resilience",
+    "subtitle": "Established in 2014 under NGO Board Malawi (NGO/R/14/08), Tiphedzane Community Support Organisation empowers vulnerable rural families through community-owned solutions."
+  },
+  "story": {
+    "title": "Our Origin & Grassroots History",
+    "text": "For over a decade, TICOSO has worked directly alongside traditional authorities, village development committees, and women groups in Nsanje District. We focus on sustainable climate-smart agriculture, maternal health care, youth education, and community savings."
+  },
+  "missionVision": {
+    "mission": "To empower rural communities in southern Malawi through sustainable agriculture, accessible health services, quality youth education, and local economic resilience.",
+    "vision": "A climate-resilient, healthy, and self-sustaining Nsanje District where every family thrives with dignity and opportunity.",
+    "values": "Integrity • Community Ownership • Transparency • Gender Equity • Accountability"
+  },
+  "executiveMessage": {
+    "title": "A Message from Our Executive Director",
+    "quote": "TICOSO was founded on a simple truth: the people of Nsanje possess immense resilience, wisdom, and determination. Our role is to provide the seed capital, technical tools, and accountable partnerships that enable communities to lift themselves out of extreme vulnerability.",
+    "author": "Chifundo Maseko",
+    "role": "Founder & Executive Director"
+  },
+  "governance": {
+    "title": "Governance, Transparency & Accountability",
+    "description": "TICOSO maintains full financial and structural transparency under NGO Board License NGO/R/14/08. Annual audits are independently performed by HLB Malawi.",
+    "principles": [
+      {
+        "title": "Independent Audits",
+        "description": "100% of donor funding and expenditure is audited annually by HLB Malawi with published reports."
+      },
+      {
+        "title": "Grassroots Board",
+        "description": "Overseen by traditional leaders, academic experts, and community representatives from Nsanje."
+      },
+      {
+        "title": "Field First Focus",
+        "description": "Over 88% of all operational funds go directly into field program execution and community assets."
+      }
+    ]
+  },
+  "teamSectionTitle": "Executive & Field Leadership",
+  "boardSectionTitle": "Board of Directors & Advisory Council"
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "News & Updates | TICOSO Malawi",
+    "description": "Latest announcements, field reports, press releases, and success stories from TICOSO in Nsanje District."
+  },
+  "header": {
+    "title": "News, Field Reports & Impact Stories",
+    "subtitle": "Discover stories of resilience, announcements, and direct reports from our staff in Nsanje District."
+  },
+  "articles": [
+    {
+      "id": "news-1",
+      "title": "TICOSO Deploys Early Flood Warning Systems in Nsanje Floodplains",
+      "summary": "With rains intensifying across the southern region, TICOSO has distributed community solar radios and activated river gauges.",
+      "content": "In preparation for the annual rainfall surge, Tiphedzane Community Support Organisation (TICOSO) has coordinated with the Nsanje District Disaster Management office to fortify Shire River communities. Volunteers have cleared riverbed sensor gauges and trained 45 village leaders on early siren protocols.",
+      "publishDate": "2026-07-10",
+      "author": "James Banda, DRR Coordinator",
+      "category": "Announcement",
+      "imageUrl": "https://images.unsplash.com/photo-1547683905-f686c993aae5?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "news-2",
+      "title": "Climate-Smart Crop Seeds Distributed to 3,000 Nsanje Farmers",
+      "summary": "Sorghum, cowpeas, and early-maturing hybrid maize seeds distributed to help farmers adapt to changing seasonal cycles.",
+      "content": "To buffer against unpredictable rainfall distribution, TICOSO’s agriculture division has successfully completed its winter seed subsidy campaign. Handing out resilient local seed blends of sorghum, pearl millet, and groundnuts.",
+      "publishDate": "2026-06-22",
+      "author": "Elena Chiume, Agriculturalist",
+      "category": "Field Report",
+      "imageUrl": "https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "news-3",
+      "title": "TICOSO Releases Comprehensive Impact Report for FY 2025",
+      "summary": "Our annual audit details milestones including 45,000 residents reached with critical health, water, and food programs.",
+      "content": "Our team is proud to publish our Annual Evaluation Report. Backed by rigorous field surveys and audited expenditures, the publication underscores a milestone year.",
+      "publishDate": "2026-05-18",
+      "author": "Chifundo Maseko, Executive Director",
+      "category": "Press Release",
+      "imageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "successStories": [
+    {
+      "id": "story-1",
+      "title": "From Flood Damage to Solar Farming Harvests",
+      "beneficiaryName": "Amina James",
+      "location": "Makhanga Village, Nsanje",
+      "story": "After losing her crops during Cyclone Freddy floods, Amina joined TICOSO’s solar drip irrigation cooperative. Today, she harvests tomatoes three times a year and pays for her children's secondary school fees.",
+      "quote": "Solar irrigation changed everything. We no longer wait helplessly for rain.",
+      "programmeId": "prog-agri",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "story-2",
+      "title": "Keeping Girls in School with Safe Sanitation",
+      "beneficiaryName": "Chisomo Phiri",
+      "location": "Tengani Primary School",
+      "story": "Prior to TICOSO building private WASH facilities, Chisomo missed school every month. With clean water and changing rooms, her attendance is now 100%.",
+      "quote": "I feel safe and confident coming to school every day now.",
+      "programmeId": "prog-edu",
+      "imageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800"
+    }
+  ]
+}

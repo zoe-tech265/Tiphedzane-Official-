@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Contact Us | TICOSO Malawi",
+    "description": "Get in touch with Tiphedzane Community Support Organisation in Nsanje District, Malawi."
+  },
+  "header": {
+    "title": "Contact Our Nsanje Community Team",
+    "subtitle": "Have questions, proposal inquiries, or partnership requests? We welcome communication from donors, volunteers, and community leaders."
+  },
+  "contactDetails": {
+    "email": "info@ticoso-malawi.org",
+    "address": "Plot 14, Boma Road",
+    "district": "Nsanje District, Malawi",
+    "registration": "NGO/R/14/08",
+    "auditor": "HLB MALAWI",
+    "phone": "+265 888 123 456",
+    "officeHours": "Monday - Friday: 7:30 AM - 4:30 PM CAT"
+  },
+  "form": {
+    "title": "Send Us a Message",
+    "subtitle": "Fill in the form below and our administrative team will respond within 24-48 business hours.",
+    "fields": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "e.g. Dr. Jane Phiri",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "e.g. jane.phiri@organization.org",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "e.g. +265 888 ...",
+      "subjectLabel": "Subject / Purpose",
+      "subjectPlaceholder": "e.g. Partnership Proposal / Grant Inquiry",
+      "categoryLabel": "Category",
+      "messageLabel": "Your Message",
+      "messagePlaceholder": "Please provide details about your inquiry or proposal..."
+    },
+    "submitButton": "Submit Inquiry to TICOSO",
+    "successMessage": "Your inquiry has been received! A member of the TICOSO team will review it and get back to you shortly."
+  },
+  "getInvolved": {
+    "heroHeadline": "Join Us in Supporting Families Across Nsanje District",
+    "heroSubheadline": "Whether as a financial donor, corporate partner, or volunteer specialist, your contribution directly empowers rural livelihoods.",
+    "volunteerIntro": "We welcome skilled volunteers in agronomy, WASH engineering, community health, and non-profit administration to collaborate on field projects.",
+    "donateIntro": "Every contribution goes directly toward purchasing drought-tolerant seeds, solar borehole components, and school nutrition packs in Nsanje.",
+    "banking": {
+      "bankName": "National Bank of Malawi - Nsanje Branch",
+      "accountNumber": "100492817293 (Kwacha / USD)",
+      "mobileMoneyNumber": "+265 888 123 456 (Airtel Money / TNM Mpamba)"
+    }
+  }
+}

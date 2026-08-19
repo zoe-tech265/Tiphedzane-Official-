@@ -1,0 +1,38 @@
+# Apache / cPanel Configuration for TICOSO
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # 1. CRITICAL: Never rewrite API endpoints so they reach the Node.js / Express backend
+  RewriteCond %{REQUEST_URI} ^/api(/|$) [NC]
+  RewriteRule ^ - [L]
+
+  # 2. Never rewrite uploaded media assets or dynamic XML / TXT endpoints
+  RewriteCond %{REQUEST_URI} ^/uploads(/|$) [NC,OR]
+  RewriteCond %{REQUEST_URI} ^/(sitemap\.xml|robots\.txt)$ [NC]
+  RewriteRule ^ - [L]
+
+  # 3. Serve existing static assets (JS, CSS, images, etc.) directly if they exist
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # 4. Route frontend SPA navigation to index.html only for non-API requests
+  RewriteCond %{REQUEST_URI} !^/api(/|$) [NC]
+  RewriteCond %{REQUEST_URI} !^/uploads(/|$) [NC]
+  RewriteCond %{DOCUMENT_ROOT}/dist/index.html -f
+  RewriteRule ^ dist/index.html [L]
+
+  RewriteCond %{REQUEST_URI} !^/api(/|$) [NC]
+  RewriteCond %{REQUEST_URI} !^/uploads(/|$) [NC]
+  RewriteCond %{DOCUMENT_ROOT}/index.html -f
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+# Correct MIME Types for Modern Web Assets
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+  AddType text/css .css
+  AddType application/json .json
+  AddType image/svg+xml .svg
+</IfModule>

@@ -1,0 +1,67 @@
+{
+  "topBar": {
+    "locationLabel": "NSANJE DISTRICT, MALAWI",
+    "registrationLabel": "NGO/R/14/08",
+    "email": "info@ticoso-malawi.org",
+    "phone": "+265 888 123 456"
+  },
+  "branding": {
+    "organizationName": "TIPHEDZANE",
+    "subTitle": "Community Support Organisation",
+    "motto": "Let us support each other"
+  },
+  "navGroups": [
+    {
+      "label": "About Us",
+      "trigger": "about",
+      "items": [
+        { "label": "Who We Are", "path": "/about" },
+        { "label": "Vision & Mission", "path": "/about/vision" },
+        { "label": "Our Story", "path": "/about/story" }
+      ]
+    },
+    {
+      "label": "Work",
+      "trigger": "work",
+      "items": [
+        { "label": "Programmes", "path": "/programmes" },
+        { "label": "Projects", "path": "/projects" }
+      ]
+    },
+    {
+      "label": "Impact",
+      "trigger": "impact",
+      "items": [
+        { "label": "Statistics", "path": "/impact" },
+        { "label": "Success Stories", "path": "/impact/success" },
+        { "label": "Gallery", "path": "/gallery" }
+      ]
+    },
+    {
+      "label": "Resources",
+      "trigger": "resources",
+      "items": [
+        { "label": "News & Media", "path": "/news" },
+        { "label": "Upcoming Events", "path": "/events" },
+        { "label": "Resources & Publications", "path": "/resources" },
+        { "label": "Partners & Donors", "path": "/partners" }
+      ]
+    },
+    {
+      "label": "Get Involved",
+      "trigger": "involved",
+      "items": [
+        { "label": "Volunteer", "path": "/volunteer" },
+        { "label": "Careers", "path": "/careers" },
+        { "label": "Partner With Us", "path": "/partners" },
+        { "label": "Donate", "path": "/donate" },
+        { "label": "Contact Community Team", "path": "/contact" }
+      ]
+    }
+  ],
+  "actions": {
+    "donateButtonLabel": "Donate Now",
+    "donatePath": "/donate",
+    "cmsStudioButtonLabel": "CMS Studio"
+  }
+}

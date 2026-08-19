@@ -1,0 +1,46 @@
+{
+  "brand": {
+    "title": "TIPHEDZANE",
+    "subtitle": "Community Support Organisation",
+    "motto": "Tiphedzane: \"Let us support each other\"",
+    "description": "Rooted in southern Malawi's Nsanje District since 2014. Registered NGO (NGO/R/14/08) delivering audited, community-led programmes in agriculture, health, education, and disaster resilience."
+  },
+  "quickLinksTitle": "Quick Links",
+  "quickLinks": [
+    { "label": "About Us", "path": "/about" },
+    { "label": "Our Programmes", "path": "/programmes" },
+    { "label": "Field Projects", "path": "/projects" },
+    { "label": "Impact Statistics", "path": "/impact" },
+    { "label": "Success Stories", "path": "/impact/success" },
+    { "label": "Publications & Audits", "path": "/resources" }
+  ],
+  "programmesTitle": "Core Interventions",
+  "programmes": [
+    { "label": "Climate-Smart Agriculture", "path": "/programmes#agriculture" },
+    { "label": "Maternal & Child Health", "path": "/programmes#health" },
+    { "label": "Youth Education & WASH", "path": "/programmes#education" },
+    { "label": "Women Empowerment & VSLA", "path": "/programmes#gender" },
+    { "label": "Disaster Risk Reduction", "path": "/programmes#climate" }
+  ],
+  "contactInfo": {
+    "title": "Nsanje Headquarters",
+    "address": "Plot 14, Boma Road, Nsanje District, Malawi",
+    "phone": "+265 888 123 456",
+    "email": "info@ticoso-malawi.org",
+    "hours": "Mon - Fri: 7:30 AM - 4:30 PM CAT"
+  },
+  "socialMediaTitle": "Connect With Us",
+  "socialLinks": {
+    "facebookUrl": "https://facebook.com/ticosomalawi",
+    "twitterUrl": "https://x.com/ticosomalawi",
+    "instagramUrl": "https://instagram.com/ticosomalawi",
+    "linkedinUrl": "https://linkedin.com/company/ticosomalawi",
+    "youtubeUrl": "https://youtube.com/@ticosomalawi",
+    "whatsappNumber": "+265 888 123 456"
+  },
+  "auditBadge": {
+    "title": "HLB MALAWI AUDITED",
+    "description": "100% Verified Donor & Project Compliance"
+  },
+  "copyright": "© 2026 Tiphedzane Community Support Organisation (TICOSO). All rights reserved. Registered under NGO Board Malawi (NGO/R/14/08)."
+}

@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "Resources & Audits | TICOSO Malawi",
+    "description": "Download audited financial reports, field newsletters, NGO certifications, and view gallery photos."
+  },
+  "header": {
+    "title": "Publications, Financial Audits & Media",
+    "subtitle": "Access official documentation, annual evaluation reports by HLB Malawi, and high-resolution photo archives from our field projects."
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "title": "TICOSO Certified Financial Audit FY2025",
+      "category": "Audit & Finance",
+      "description": "Independent auditor report by HLB Malawi confirming 100% compliant allocation to field projects.",
+      "fileSize": "2.4 MB",
+      "fileType": "PDF Document",
+      "fileDataUrl": "#",
+      "uploadDate": "15/01/2026",
+      "downloadCount": 342
+    },
+    {
+      "id": "doc-2",
+      "title": "Nsanje District Climate Resilience Strategy",
+      "category": "Field Newsletter",
+      "description": "Quarterly field update covering solar irrigation boreholes and village savings groups in Makhanga.",
+      "fileSize": "1.8 MB",
+      "fileType": "PDF Document",
+      "fileDataUrl": "#",
+      "uploadDate": "02/02/2026",
+      "downloadCount": 189
+    },
+    {
+      "id": "doc-3",
+      "title": "NGO Board Malawi Official Registration Certificate",
+      "category": "NGO Certificate",
+      "description": "Official registration documentation under License NGO/R/14/08 for Tiphedzane Community Support Org.",
+      "fileSize": "850 KB",
+      "fileType": "PDF Document",
+      "fileDataUrl": "#",
+      "uploadDate": "10/10/2025",
+      "downloadCount": 512
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Solar Water Pump Installation",
+      "category": "agriculture",
+      "imageUrl": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=800",
+      "caption": "Installing photovoltaic pumps along the Shire riverbanks in Makhanga.",
+      "date": "2026-03-12"
+    },
+    {
+      "id": "gal-2",
+      "title": "Mobile Nutritional Assessment Clinic",
+      "category": "health",
+      "imageUrl": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&q=80&w=800",
+      "caption": "Community health workers screening children under five in Ndamera.",
+      "date": "2026-04-05"
+    },
+    {
+      "id": "gal-3",
+      "title": "Primary School Porridge Feeding Program",
+      "category": "education",
+      "imageUrl": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&q=80&w=800",
+      "caption": "Daily nutritious porridge distributed to primary pupils in Tengani.",
+      "date": "2026-05-19"
+    },
+    {
+      "id": "gal-4",
+      "title": "Village Savings & Loan Meeting",
+      "category": "gender",
+      "imageUrl": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800",
+      "caption": "Women group members depositing weekly savings in Sorgin Village.",
+      "date": "2026-06-01"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Where is TICOSO registered and headquartered?",
+      "answer": "TICOSO is registered under NGO Board Malawi (NGO/R/14/08) and headquartered in Nsanje District Boma, Malawi.",
+      "category": "General"
+    },
+    {
+      "id": "faq-2",
+      "question": "How does TICOSO ensure donor transparency and audit standards?",
+      "answer": "We submit full annual audits verified by HLB Malawi, keeping operational costs lean and directly directing funds to field projects.",
+      "category": "Accountability"
+    },
+    {
+      "id": "faq-3",
+      "question": "How can international or local donors partner with TICOSO?",
+      "answer": "You can reach us through our Contact form or email info@ticoso-malawi.org to initiate joint grant or project proposals.",
+      "category": "Partnerships"
+    }
+  ]
+}

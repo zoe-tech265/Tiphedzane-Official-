@@ -1,0 +1,23 @@
+{
+  "61da217b01e4a7673c6110c350c7192cf9341cd9e34044be61e31e564094ff69": {
+    "id": "usr-viewer",
+    "email": "viewer@ticoso-malawi.org",
+    "name": "Board Auditor",
+    "role": "Viewer",
+    "createdAt": "2026-08-14T13:59:04.476Z"
+  },
+  "b1a4759fb26f3e8a883fa2149f982caeceef29db421a65816285dae087684cf4": {
+    "id": "usr-master",
+    "email": "dansamike1@gmail.com",
+    "name": "Master Administrator",
+    "role": "Administrator",
+    "createdAt": "2026-08-14T13:59:04.518Z"
+  },
+  "fbbed4cf04f0cbc5dce15386c982aa3b2e4874f660cfb110ec4d34893605c64a": {
+    "id": "usr-master",
+    "email": "dansamike1@gmail.com",
+    "name": "Master Administrator",
+    "role": "Administrator",
+    "createdAt": "2026-08-19T15:16:13.561Z"
+  }
+}

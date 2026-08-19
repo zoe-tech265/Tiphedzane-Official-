@@ -1,0 +1,60 @@
+{
+  "hero": {
+    "titleMain": "Empowering Communities"
+  },
+  "contact": {
+    "email": "info@tiphedzane.org",
+    "address": "TICOSO Field HQ, Main Road, Nsanje Boma",
+    "district": "Nsanje District, Shire Valley, Southern Malawi",
+    "registration": "NGO Board Reg: NGO/R/14/08 | CONGOMA Reg: C568/2013",
+    "auditor": "Independent Annual Audit Compliance",
+    "phone": "+265 888 123 456 / +265 999 654 321"
+  },
+  "team": [
+    {
+      "id": "team-1",
+      "name": "Mike Dansa",
+      "role": "CEO",
+      "department": "",
+      "email": "mike@tiphedzane.org",
+      "bio": "",
+      "imageUrl": "https://res.cloudinary.com/zv3kqqqa/image/upload/v1786717155/TICOSO_1210099935_ikhseg_ca9ada.webp"
+    },
+    {
+      "id": "team-2",
+      "name": "Timmy Mayamiko Kawiya",
+      "role": "Finance and Administration Manager",
+      "department": "",
+      "email": "timmy@tiphedzane.org",
+      "bio": "",
+      "imageUrl": "https://res.cloudinary.com/zv3kqqqa/image/upload/v1786717131/1786212161432.jpg_pizyis_ca9ada.webp"
+    },
+    {
+      "id": "team-3",
+      "name": "Grace Njola",
+      "role": "Programs Manager",
+      "department": "",
+      "email": "grace@tiphedzane.org",
+      "bio": "",
+      "imageUrl": "https://res.cloudinary.com/zv3kqqqa/image/upload/v1786717142/TICOSO-6_1210099934_dvwue0_ca9ada.webp"
+    },
+    {
+      "id": "team-4",
+      "name": "Jacqueline Macheso",
+      "role": "Resource Mobilization Officer",
+      "department": "",
+      "email": "jacqueline@tiphedzane.org",
+      "bio": "",
+      "imageUrl": "https://res.cloudinary.com/zv3kqqqa/image/upload/v1786717168/Screenshot_14-8-2026_16927_web.whatsapp.com_whdba9_ca9ada.webp"
+    },
+    {
+      "id": "team-5",
+      "name": "Maria Bauleni",
+      "role": "Accounts Assistant",
+      "department": "",
+      "email": "maria@tiphedzane.org",
+      "bio": "",
+      "imageUrl": "https://res.cloudinary.com/zv3kqqqa/image/upload/v1786717136/IMG-20260309-WA0200.jpg_svgjei_ca9ada.jpg"
+    }
+  ]
+}

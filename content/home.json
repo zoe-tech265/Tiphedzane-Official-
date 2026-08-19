@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "badge": "TIPHEDZANE: \"Let us support each other\"",
+    "orgTitle": "Tiphedzane Community Support Organisation",
+    "titleMain": "Empowering Communities.",
+    "titleAccent": "Transforming Lives.",
+    "titleGradient": "Building a Better Future.",
+    "description": "At the grassroots of southern Malawi's isolated Nsanje District, we deliver audited, high-impact interventions in climate-smart agriculture, life-saving maternal health, and youth education.",
+    "primaryCta": "Explore Our Programmes",
+    "primaryCtaPath": "/programmes",
+    "secondaryCta": "Partner With Us",
+    "secondaryCtaPath": "/donate",
+    "bgImageUrl": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=1600",
+    "bgImagePosition": "center"
+  },
+  "stats": [
+    { "id": "1", "number": "42,000+", "label": "Lives Impacted", "subtext": "Direct beneficiaries across Nsanje" },
+    { "id": "2", "number": "5 Core", "label": "Development Programmes", "subtext": "Audited community intervention areas" },
+    { "id": "3", "number": "12,400+", "label": "Farmers Supported", "subtext": "Climate-smart agriculture technology" },
+    { "id": "4", "number": "100%", "label": "Community-Led", "subtext": "Grassroots management & execution" }
+  ],
+  "missionQuote": {
+    "quote": "Sustainable change happens when local communities lead their own development with dignity and transparent support.",
+    "author": "Chifundo Maseko",
+    "role": "Executive Director & Founder, TICOSO"
+  },
+  "programmesSection": {
+    "title": "Our Core Programmes",
+    "subtitle": "High-Impact Interventions Tailored for Nsanje District",
+    "viewAllLabel": "View All Programmes"
+  },
+  "projectsSection": {
+    "title": "Active Field Projects",
+    "subtitle": "Real-time updates from our solar irrigation, WASH, and agricultural initiatives across Nsanje",
+    "viewAllLabel": "Explore All Field Projects"
+  },
+  "newsletter": {
+    "title": "Stay Connected with Grassroots Impact in Nsanje",
+    "subtitle": "Subscribe to our quarterly field newsletter for audited project updates, farmer stories, and community achievements.",
+    "placeholder": "Enter your email address...",
+    "buttonText": "Subscribe to Newsletter",
+    "successMessage": "Thank you! You have successfully subscribed to TICOSO field updates."
+  }
+}

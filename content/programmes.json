@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "Our Programmes | TICOSO Malawi",
+    "description": "Explore TICOSO's 5 core development programmes in agriculture, maternal health, education, gender equality, and disaster management."
+  },
+  "header": {
+    "title": "Our Core Programmes",
+    "subtitle": "Audited, community-driven interventions tackling food insecurity, healthcare gaps, educational barriers, and climate shocks in Nsanje District."
+  },
+  "programmes": [
+    {
+      "id": "prog-agri",
+      "title": "Climate-Smart Agriculture & Food Security",
+      "tagline": "Helping farming families grow food all year round",
+      "description": "Empowering smallholder farmers in Nsanje with drought-resistant farming practices, seed multiplication, and solar-irrigation technologies.",
+      "longDescription": "Agriculture remains the backbone of Nsanje district, yet climate change, characterized by severe droughts and heavy Shire River flooding, threatens food security. Our Climate-Smart Agriculture programme teaches conservation agriculture, introduces heat-tolerant seed varieties, installs solar-powered drip-irrigation pumps, and supports local grain cooperatives to improve post-harvest storage and market access.",
+      "icon": "Sprout",
+      "color": "text-brand-green-600",
+      "bgColor": "bg-emerald-50/50",
+      "metric": "12,400+ farmers supported",
+      "beneficiariesCount": 12400,
+      "category": "agriculture",
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "prog-health",
+      "title": "Maternal & Child Health Support",
+      "tagline": "Medical support and nutritious food for mothers & babies",
+      "description": "Improving healthcare outcomes for mothers and infants under five through mobile health clinics, nutritional feeding, and hygiene education.",
+      "longDescription": "We bridge healthcare gaps in remote hard-to-reach villages across Nsanje. By training community health workers, organizing maternal referral pathways, deploying mobile nutritional assessment clinics, and promoting clean water and sanitation (WASH), we combat malnutrition and lower maternal and under-five mortality rates.",
+      "icon": "Heart",
+      "color": "text-brand-blue-600",
+      "bgColor": "bg-blue-50/50",
+      "metric": "18,500+ mothers & babies served",
+      "beneficiariesCount": 18500,
+      "category": "health",
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "prog-edu",
+      "title": "Youth Education & WASH in Schools",
+      "tagline": "Helping children stay healthy, happy, and in school",
+      "description": "Supporting vulnerable children with school fees, educational materials, safe school sanitation, and solar lighting for studying.",
+      "longDescription": "Education unlocks the potential of Nsanje youth. We operate school feeding programmes to boost attendance, distribute solar-powered reading lamps for off-grid students, build gender-segregated sanitation facilities for adolescent girls to prevent dropouts, and offer vocational skills scholarships to out-of-school youths.",
+      "icon": "BookOpen",
+      "color": "text-brand-warm-600",
+      "bgColor": "bg-amber-50/50",
+      "metric": "8,200+ pupils active",
+      "beneficiariesCount": 8200,
+      "category": "education",
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "prog-gender",
+      "title": "Women Empowerment & Rights (VSLA)",
+      "tagline": "Helping women save, start small businesses, and lead",
+      "description": "Promoting gender equality through Village Savings and Loan Associations (VSLA) and combating gender-based violence (GBV).",
+      "longDescription": "We believe that sustainable community development occurs when women are economically and socially empowered. Our program establishes Village Savings and Loan Associations (VSLAs), offers business training, supports women-led cooperatives, and runs community awareness programs targeting early marriages and gender-based violence.",
+      "icon": "Users",
+      "color": "text-brand-earth-600",
+      "bgColor": "bg-orange-50/50",
+      "metric": "6,100+ members independent",
+      "beneficiariesCount": 6100,
+      "category": "gender",
+      "featured": false,
+      "imageUrl": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "prog-climate",
+      "title": "Disaster Risk Reduction & Resilience",
+      "tagline": "Keeping communities safe from floods and climate disasters",
+      "description": "Preparing vulnerable Shire Valley communities for floods and droughts with early warning systems and afforestation.",
+      "longDescription": "Nsanje is highly susceptible to climate shocks. TICOSO works hand-in-hand with civil protection committees to implement community-based early warning radio systems, create evacuation route maps, construct elevated safe shelters, and restore riverbank ecosystems by planting millions of flood-mitigating bamboo and indigenous trees.",
+      "icon": "Shield",
+      "color": "text-brand-warm-700",
+      "bgColor": "bg-red-50/50",
+      "metric": "22,000+ residents prepared",
+      "beneficiariesCount": 22000,
+      "category": "climate",
+      "featured": true,
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800"
+    }
+  ]
+}
